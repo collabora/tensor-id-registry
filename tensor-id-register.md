@@ -31,6 +31,10 @@
 |facemesh-v2-out-landmarks | [details](/tensors/facemesh-v2-out-landmarks.md) |
 |facemesh-v2-out-presence | [details](/tensors/facemesh-v2-out-presence.md) |
 |facemesh-v2-out-blendshapes | [details](/tensors/facemesh-v2-out-blendshapes.md) |
+|hopenet-out-yaw | [details](/tensors/hopenet-out-yaw.md) |
+|hopenet-out-pitch | [details](/tensors/hopenet-out-pitch.md) |
+|hopenet-softmaxed-out-yaw | [details](/tensors/hopenet-softmaxed-out-yaw.md) |
+|hopenet-softmaxed-out-pitch | [details](/tensors/hopenet-softmaxed-out-pitch.md) |
 
 # Tensor Groups (Model Family)
 
@@ -45,3 +49,5 @@
 |palm-detection-out | [details](/tensor-groups/palm-detection-out.md) |
 |facemesh-v1-out | [details](/tensor-groups/facemesh-v1-out.md) |
 |facemesh-v2-out | [details](/tensor-groups/facemesh-v2-out.md) |
+|l2cs-net-out | [details](/tensor-groups/l2cs-net-out.md) |
+|l2cs-net-softmaxed-out | [details](/tensor-groups/l2cs-net-softmaxed-out.md) |
